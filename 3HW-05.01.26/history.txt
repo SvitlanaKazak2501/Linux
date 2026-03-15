@@ -1,0 +1,23 @@
+   0 clear
+   1 mkdir -p /home/user/start /opt/task
+   2 touch /h/opt/task/start.txt
+   3 echo "Start" > /home/user/start/1.txt
+   4 date >> /home/user/start/1.txt
+   5 cat /home/user/start/1.txt
+   6 cp -r /home/user/start/1.txt /opt/task/start.txt
+   7 cd
+   8 ls - a /
+   9 ls -a /
+  10 tail -4
+  11 ls -a / | tail -n 4 >> start.txt
+  12 cat start.txt
+  13 cp -r /home/user/start/1.txt /opt/task/start.txt
+  14 cat /opt/task/start.txt
+  15 ls -a / | tail -n 4 >> start.txt
+  16 cat /opt/task/start.txt
+  17 ls -a /
+  18 ls -a / | tail -n 4 >> start.txt
+  19 cat /opt/task/start.txt
+  20 ls -a / | tail -n 4 >> /opt/task/start.txt
+  21 cat /opt/task/start.txt
+  22 history > history.txt

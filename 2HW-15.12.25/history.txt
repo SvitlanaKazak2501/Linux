@@ -1,0 +1,9 @@
+ 0 mkdir /home/animals /home/animals/dogs /home/animals/cats /home/animals/fish /home/humans 
+   1 touch /home/animals/dogs/pluto /home/animals/cats/garfield /home/animals/fish/nemo /tmp/adam /tmp/evA
+   2 cp /tmp/adam /home/humans
+   3 mv /tmp/evA /otp/eve
+   4 mv /tmp/evA /opt/eve
+   5 mv /opt/eve /home/humans
+   6 cd /home
+   7 tree
+   8 history > /tmp/history.txt&& export_file /tmp/history.txt

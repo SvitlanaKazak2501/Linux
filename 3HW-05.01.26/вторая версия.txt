@@ -1,0 +1,14 @@
+   0 mkdir -p /home/user/start /opt/task && echo "Start" >> / home/user/start/1.txt
+   1 mkdir -p /home/user/start /opt/task && echo "Start" >> /home/user/start/1.txt
+   2 date +%D >> /home/user/start/1.txt
+   3 cp /home/user/start/1.txt /opt/tast/start.txt
+   4 cp /home/user/start/1.txt /opt/task/start.txt
+   5 ls -a
+   6 cd
+   7 ls -a
+   8 cd /
+   9 ls -s
+  10 ls -a
+  11 cat 
+  12 cat /opt/task/start.txt
+  13 history > history.txt | export_file history.txt

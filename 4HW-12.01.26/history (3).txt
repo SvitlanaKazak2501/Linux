@@ -1,0 +1,28 @@
+01/18/26
+Modified with text editor
+Filesystem                Size      Used Available Use% Mounted on
+/dev/root                 4.9G      2.3G      2.6G  47% /
+   1 df -h / >> /home/1.txt
+   2 history | tail -3
+   3 history | tail -3 >> /home/1.txt
+cron:x:16:16:cron:/var/spool/cron:/sbin/nologin
+at:x:25:25:at:/var/spool/cron/atjobs:/sbin/nologin
+11
+   0 date +%D > /home/1.txt
+   1 df -h / >> /home/1.txt
+   2 history | tail -3
+   3 history | tail -3 >> /home/1.txt
+   4 cat /etc/password | grep -w 'cron' 
+   5 cat /etc/password | grep -w ' 
+   6 cat /etc/passwd | grep -w 'cron'  >>
+   7 cat /etc/password | grep -w 'cron' >> /home/1.txt
+   8 cat /etc/passwd | grep -w 'cron' >> /home/1.txt
+   9 cat /home/1.txt
+  10 cat /etc/group | grep -w 'root' | wc -l
+  11 cat /etc/group | grep -w 'root' | wc -l >> /home/1.txt
+  12 cat /home/1.txt
+  13 nano 1.txt
+  14 nano /home/1.txt
+  15 history
+  16 cat /home/1.txt > history.txt | history >> history.txt | export_file history.txt 
+  17 history >> history.txt | export_file history.txt 
